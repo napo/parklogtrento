@@ -268,10 +268,10 @@
         "percentuale_media": 19.6
       },
       {
-        "media": 38.4,
+        "media": 38.8,
         "min": 32,
         "max": 46,
-        "percentuale_media": 19.2
+        "percentuale_media": 19.4
       },
       {
         "media": 38.4,
@@ -396,10 +396,10 @@
         "percentuale_media": 18.8
       },
       {
-        "media": 39.4,
+        "media": 39.6,
         "min": 32,
         "max": 51,
-        "percentuale_media": 19.7
+        "percentuale_media": 19.8
       },
       {
         "media": 38.8,
@@ -2316,10 +2316,10 @@
         "percentuale_media": 73.7
       },
       {
-        "media": 28.0,
+        "media": 28.6,
         "min": 16,
-        "max": 36,
-        "percentuale_media": 73.8
+        "max": 38,
+        "percentuale_media": 75.3
       },
       {
         "media": 28.1,
@@ -2441,13 +2441,13 @@
         "media": 27.4,
         "min": 16,
         "max": 38,
-        "percentuale_media": 72.0
+        "percentuale_media": 72.1
       },
       {
-        "media": 27.4,
+        "media": 27.9,
         "min": 16,
-        "max": 36,
-        "percentuale_media": 72.0
+        "max": 38,
+        "percentuale_media": 73.4
       },
       {
         "media": 27.7,
@@ -3343,7 +3343,7 @@
         "media": 8.1,
         "min": 3,
         "max": 16,
-        "percentuale_media": 50.8
+        "percentuale_media": 50.7
       },
       {
         "media": 7.5,
@@ -3468,10 +3468,10 @@
         "percentuale_media": 46.1
       },
       {
-        "media": 7.5,
+        "media": 7.4,
         "min": 3,
         "max": 16,
-        "percentuale_media": 46.8
+        "percentuale_media": 46.5
       },
       {
         "media": 7.9,
@@ -4364,10 +4364,10 @@
         "percentuale_media": 42.5
       },
       {
-        "media": 20.6,
+        "media": 20.8,
         "min": 11,
         "max": 31,
-        "percentuale_media": 42.9
+        "percentuale_media": 43.3
       },
       {
         "media": 20.2,
@@ -4486,16 +4486,16 @@
         "percentuale_media": 41.2
       },
       {
-        "media": 19.8,
+        "media": 19.9,
         "min": 11,
         "max": 28,
-        "percentuale_media": 41.3
+        "percentuale_media": 41.4
       },
       {
-        "media": 20.3,
+        "media": 20.5,
         "min": 13,
         "max": 30,
-        "percentuale_media": 42.3
+        "percentuale_media": 42.7
       },
       {
         "media": 20.7,
@@ -5388,10 +5388,10 @@
         "percentuale_media": 77.4
       },
       {
-        "media": 14.4,
+        "media": 14.2,
         "min": 10,
         "max": 18,
-        "percentuale_media": 79.9
+        "percentuale_media": 79.1
       },
       {
         "media": 14.4,
@@ -5513,13 +5513,13 @@
         "media": 13.6,
         "min": 7,
         "max": 18,
-        "percentuale_media": 75.7
+        "percentuale_media": 75.6
       },
       {
-        "media": 13.6,
+        "media": 13.5,
         "min": 9,
         "max": 18,
-        "percentuale_media": 75.6
+        "percentuale_media": 74.8
       },
       {
         "media": 14.0,
@@ -6415,7 +6415,7 @@
         "media": 23.1,
         "min": 18,
         "max": 26,
-        "percentuale_media": 89.0
+        "percentuale_media": 88.7
       },
       {
         "media": 23.6,
@@ -6537,13 +6537,13 @@
         "media": 22.8,
         "min": 16,
         "max": 26,
-        "percentuale_media": 87.9
+        "percentuale_media": 87.8
       },
       {
-        "media": 23.0,
+        "media": 22.9,
         "min": 18,
         "max": 26,
-        "percentuale_media": 88.6
+        "percentuale_media": 88.2
       },
       {
         "media": 23.3,
@@ -7436,7 +7436,7 @@
         "percentuale_media": 78.9
       },
       {
-        "media": 55.7,
+        "media": 55.6,
         "min": 46,
         "max": 67,
         "percentuale_media": 79.5
@@ -8463,7 +8463,7 @@
         "media": 3.6,
         "min": 1,
         "max": 6,
-        "percentuale_media": 30.2
+        "percentuale_media": 29.9
       },
       {
         "media": 3.4,
@@ -8585,13 +8585,13 @@
         "media": 3.4,
         "min": 1,
         "max": 5,
-        "percentuale_media": 28.3
+        "percentuale_media": 28.2
       },
       {
         "media": 3.4,
         "min": 1,
         "max": 5,
-        "percentuale_media": 28.5
+        "percentuale_media": 28.3
       },
       {
         "media": 3.5,
@@ -9484,10 +9484,10 @@
         "percentuale_media": 61.5
       },
       {
-        "media": 9.2,
+        "media": 9.3,
         "min": 6,
         "max": 15,
-        "percentuale_media": 57.5
+        "percentuale_media": 57.8
       },
       {
         "media": 9.7,
@@ -9615,7 +9615,7 @@
         "media": 9.7,
         "min": 6,
         "max": 15,
-        "percentuale_media": 60.7
+        "percentuale_media": 60.8
       },
       {
         "media": 9.4,
