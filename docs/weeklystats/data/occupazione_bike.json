@@ -2,7 +2,7 @@
   "Area Ex Zuffo": {
     "Monday": [
       {
-        "media": 39.8,
+        "media": 39.9,
         "min": 31,
         "max": 52,
         "percentuale_media": 19.9
@@ -14,16 +14,16 @@
         "percentuale_media": 20.1
       },
       {
-        "media": 40.4,
+        "media": 40.7,
         "min": 36,
         "max": 51,
-        "percentuale_media": 20.2
+        "percentuale_media": 20.3
       },
       {
-        "media": 43.7,
+        "media": 44.1,
         "min": 32,
         "max": 52,
-        "percentuale_media": 21.8
+        "percentuale_media": 22.1
       },
       {
         "media": 39.8,
@@ -962,16 +962,16 @@
         "percentuale_media": 19.5
       },
       {
-        "media": 39.6,
+        "media": 40.3,
         "min": 31,
-        "max": 48,
-        "percentuale_media": 19.8
+        "max": 51,
+        "percentuale_media": 20.1
       },
       {
         "media": 39.3,
         "min": 31,
-        "max": 48,
-        "percentuale_media": 19.6
+        "max": 51,
+        "percentuale_media": 19.7
       },
       {
         "media": 39.6,
@@ -986,19 +986,19 @@
         "percentuale_media": 19.2
       },
       {
-        "media": 38.9,
+        "media": 39.0,
         "min": 31,
-        "max": 48,
+        "max": 51,
         "percentuale_media": 19.5
       },
       {
-        "media": 39.4,
+        "media": 39.7,
         "min": 31,
         "max": 51,
-        "percentuale_media": 19.7
+        "percentuale_media": 19.9
       },
       {
-        "media": 40.4,
+        "media": 40.5,
         "min": 31,
         "max": 51,
         "percentuale_media": 20.2
@@ -1016,10 +1016,10 @@
         "percentuale_media": 19.4
       },
       {
-        "media": 39.3,
+        "media": 39.7,
         "min": 31,
         "max": 52,
-        "percentuale_media": 19.6
+        "percentuale_media": 19.9
       }
     ]
   },
@@ -2050,10 +2050,10 @@
   "Ex lavatoio pubblico": {
     "Monday": [
       {
-        "media": 28.7,
+        "media": 28.6,
         "min": 15,
         "max": 38,
-        "percentuale_media": 75.6
+        "percentuale_media": 75.4
       },
       {
         "media": 28.2,
@@ -2062,16 +2062,16 @@
         "percentuale_media": 74.3
       },
       {
-        "media": 29.8,
-        "min": 22,
+        "media": 29.4,
+        "min": 17,
         "max": 38,
-        "percentuale_media": 78.3
+        "percentuale_media": 77.5
       },
       {
-        "media": 32.2,
-        "min": 22,
+        "media": 31.2,
+        "min": 17,
         "max": 38,
-        "percentuale_media": 84.7
+        "percentuale_media": 82.1
       },
       {
         "media": 29.7,
@@ -3010,16 +3010,16 @@
         "percentuale_media": 71.8
       },
       {
+        "media": 27.4,
+        "min": 15,
+        "max": 37,
+        "percentuale_media": 72.1
+      },
+      {
         "media": 28.0,
         "min": 15,
         "max": 37,
         "percentuale_media": 73.7
-      },
-      {
-        "media": 28.1,
-        "min": 15,
-        "max": 37,
-        "percentuale_media": 73.9
       },
       {
         "media": 28.3,
@@ -3037,19 +3037,19 @@
         "media": 27.8,
         "min": 15,
         "max": 37,
-        "percentuale_media": 73.2
-      },
-      {
-        "media": 27.8,
-        "min": 15,
-        "max": 37,
         "percentuale_media": 73.1
       },
       {
-        "media": 29.2,
+        "media": 27.5,
+        "min": 15,
+        "max": 37,
+        "percentuale_media": 72.4
+      },
+      {
+        "media": 29.1,
         "min": 15,
         "max": 38,
-        "percentuale_media": 76.7
+        "percentuale_media": 76.5
       },
       {
         "media": 28.1,
@@ -3064,10 +3064,10 @@
         "percentuale_media": 73.3
       },
       {
-        "media": 28.0,
+        "media": 27.6,
         "min": 15,
         "max": 38,
-        "percentuale_media": 73.6
+        "percentuale_media": 72.6
       }
     ]
   },
@@ -3077,7 +3077,7 @@
         "media": 7.7,
         "min": 3,
         "max": 16,
-        "percentuale_media": 48.2
+        "percentuale_media": 48.3
       },
       {
         "media": 7.6,
@@ -3089,13 +3089,13 @@
         "media": 8.7,
         "min": 4,
         "max": 15,
-        "percentuale_media": 54.1
+        "percentuale_media": 54.4
       },
       {
-        "media": 6.8,
+        "media": 7.0,
         "min": 3,
         "max": 16,
-        "percentuale_media": 42.7
+        "percentuale_media": 44.0
       },
       {
         "media": 7.8,
@@ -4034,10 +4034,10 @@
         "percentuale_media": 46.6
       },
       {
-        "media": 8.0,
+        "media": 8.1,
         "min": 3,
         "max": 16,
-        "percentuale_media": 50.2
+        "percentuale_media": 50.9
       },
       {
         "media": 7.8,
@@ -4064,16 +4064,16 @@
         "percentuale_media": 49.4
       },
       {
-        "media": 7.9,
+        "media": 8.0,
         "min": 3,
         "max": 16,
-        "percentuale_media": 49.6
+        "percentuale_media": 49.9
       },
       {
         "media": 7.7,
         "min": 3,
         "max": 16,
-        "percentuale_media": 48.2
+        "percentuale_media": 48.3
       },
       {
         "media": 7.8,
@@ -4091,14 +4091,14 @@
         "media": 7.8,
         "min": 3,
         "max": 16,
-        "percentuale_media": 48.5
+        "percentuale_media": 49.0
       }
     ]
   },
   "Parcheggio Monte Baldo": {
     "Monday": [
       {
-        "media": 21.8,
+        "media": 21.9,
         "min": 13,
         "max": 29,
         "percentuale_media": 45.5
@@ -4116,10 +4116,10 @@
         "percentuale_media": 54.5
       },
       {
-        "media": 24.2,
+        "media": 24.3,
         "min": 14,
         "max": 29,
-        "percentuale_media": 50.5
+        "percentuale_media": 50.6
       },
       {
         "media": 23.5,
@@ -5058,13 +5058,13 @@
         "percentuale_media": 42.4
       },
       {
-        "media": 22.2,
+        "media": 22.3,
         "min": 13,
         "max": 30,
-        "percentuale_media": 46.2
+        "percentuale_media": 46.6
       },
       {
-        "media": 21.5,
+        "media": 21.6,
         "min": 13,
         "max": 30,
         "percentuale_media": 44.9
@@ -5088,16 +5088,16 @@
         "percentuale_media": 44.6
       },
       {
-        "media": 21.4,
+        "media": 21.5,
         "min": 13,
         "max": 30,
-        "percentuale_media": 44.6
+        "percentuale_media": 44.8
       },
       {
         "media": 21.6,
         "min": 13,
         "max": 29,
-        "percentuale_media": 45.0
+        "percentuale_media": 45.1
       },
       {
         "media": 21.3,
@@ -5112,10 +5112,10 @@
         "percentuale_media": 43.4
       },
       {
-        "media": 20.9,
+        "media": 21.0,
         "min": 13,
         "max": 29,
-        "percentuale_media": 43.5
+        "percentuale_media": 43.8
       }
     ]
   },
@@ -5134,16 +5134,16 @@
         "percentuale_media": 76.5
       },
       {
-        "media": 12.6,
+        "media": 12.7,
         "min": 11,
         "max": 18,
-        "percentuale_media": 70.2
+        "percentuale_media": 70.4
       },
       {
         "media": 13.6,
         "min": 10,
         "max": 18,
-        "percentuale_media": 75.6
+        "percentuale_media": 75.8
       },
       {
         "media": 13.6,
@@ -6085,7 +6085,7 @@
         "media": 14.4,
         "min": 11,
         "max": 18,
-        "percentuale_media": 80.2
+        "percentuale_media": 80.1
       },
       {
         "media": 14.2,
@@ -6115,13 +6115,13 @@
         "media": 13.9,
         "min": 10,
         "max": 18,
-        "percentuale_media": 77.3
+        "percentuale_media": 77.2
       },
       {
         "media": 14.0,
         "min": 10,
         "max": 18,
-        "percentuale_media": 77.6
+        "percentuale_media": 77.5
       },
       {
         "media": 14.1,
@@ -6158,16 +6158,16 @@
         "percentuale_media": 89.5
       },
       {
-        "media": 22.6,
+        "media": 22.7,
         "min": 18,
         "max": 26,
-        "percentuale_media": 87.1
+        "percentuale_media": 87.4
       },
       {
-        "media": 22.9,
+        "media": 23.1,
         "min": 19,
         "max": 26,
-        "percentuale_media": 88.1
+        "percentuale_media": 88.9
       },
       {
         "media": 23.0,
@@ -7106,16 +7106,16 @@
         "percentuale_media": 89.8
       },
       {
-        "media": 23.1,
+        "media": 23.3,
         "min": 18,
         "max": 26,
-        "percentuale_media": 88.8
+        "percentuale_media": 89.4
       },
       {
         "media": 23.1,
         "min": 18,
         "max": 26,
-        "percentuale_media": 88.9
+        "percentuale_media": 89.0
       },
       {
         "media": 23.4,
@@ -7133,19 +7133,19 @@
         "media": 23.4,
         "min": 18,
         "max": 26,
-        "percentuale_media": 90.1
+        "percentuale_media": 90.2
       },
       {
         "media": 23.2,
         "min": 17,
         "max": 26,
-        "percentuale_media": 89.1
+        "percentuale_media": 89.3
       },
       {
-        "media": 23.0,
+        "media": 23.1,
         "min": 17,
         "max": 26,
-        "percentuale_media": 88.6
+        "percentuale_media": 88.7
       },
       {
         "media": 23.4,
@@ -7160,10 +7160,10 @@
         "percentuale_media": 90.4
       },
       {
-        "media": 23.3,
+        "media": 23.4,
         "min": 18,
         "max": 26,
-        "percentuale_media": 89.8
+        "percentuale_media": 90.2
       }
     ]
   },
@@ -7185,13 +7185,13 @@
         "media": 56.0,
         "min": 46,
         "max": 65,
-        "percentuale_media": 79.9
+        "percentuale_media": 80.0
       },
       {
-        "media": 57.1,
+        "media": 57.2,
         "min": 46,
         "max": 67,
-        "percentuale_media": 81.6
+        "percentuale_media": 81.7
       },
       {
         "media": 55.0,
@@ -8163,7 +8163,7 @@
         "media": 56.6,
         "min": 45,
         "max": 69,
-        "percentuale_media": 80.8
+        "percentuale_media": 80.9
       },
       {
         "media": 56.5,
@@ -8184,17 +8184,17 @@
         "percentuale_media": 79.6
       },
       {
-        "media": 55.5,
+        "media": 55.6,
         "min": 45,
         "max": 69,
-        "percentuale_media": 79.3
+        "percentuale_media": 79.4
       }
     ]
   },
   "Via Bartali": {
     "Monday": [
       {
-        "media": 3.3,
+        "media": 3.4,
         "min": 1,
         "max": 6,
         "percentuale_media": 27.9
@@ -8206,16 +8206,16 @@
         "percentuale_media": 26.1
       },
       {
-        "media": 2.8,
+        "media": 2.9,
         "min": 1,
         "max": 5,
-        "percentuale_media": 23.7
+        "percentuale_media": 23.9
       },
       {
         "media": 3.2,
         "min": 1,
         "max": 5,
-        "percentuale_media": 26.5
+        "percentuale_media": 27.0
       },
       {
         "media": 3.0,
@@ -9157,13 +9157,13 @@
         "media": 3.4,
         "min": 1,
         "max": 6,
-        "percentuale_media": 28.2
+        "percentuale_media": 28.5
       },
       {
         "media": 3.3,
         "min": 1,
         "max": 6,
-        "percentuale_media": 27.8
+        "percentuale_media": 27.9
       },
       {
         "media": 3.5,
@@ -9187,7 +9187,7 @@
         "media": 3.4,
         "min": 1,
         "max": 6,
-        "percentuale_media": 28.3
+        "percentuale_media": 28.4
       },
       {
         "media": 3.5,
@@ -9211,7 +9211,7 @@
         "media": 3.4,
         "min": 1,
         "max": 6,
-        "percentuale_media": 28.4
+        "percentuale_media": 28.6
       }
     ]
   },
@@ -9233,13 +9233,13 @@
         "media": 8.5,
         "min": 6,
         "max": 13,
-        "percentuale_media": 53.2
+        "percentuale_media": 53.3
       },
       {
         "media": 9.2,
         "min": 6,
         "max": 15,
-        "percentuale_media": 57.4
+        "percentuale_media": 57.3
       },
       {
         "media": 9.4,
@@ -10181,13 +10181,13 @@
         "media": 8.8,
         "min": 6,
         "max": 15,
-        "percentuale_media": 54.8
+        "percentuale_media": 54.9
       },
       {
         "media": 9.5,
         "min": 6,
         "max": 15,
-        "percentuale_media": 59.5
+        "percentuale_media": 59.4
       },
       {
         "media": 9.5,
@@ -10211,7 +10211,7 @@
         "media": 9.5,
         "min": 6,
         "max": 15,
-        "percentuale_media": 59.4
+        "percentuale_media": 59.5
       },
       {
         "media": 9.5,
@@ -10235,7 +10235,7 @@
         "media": 9.4,
         "min": 6,
         "max": 15,
-        "percentuale_media": 58.8
+        "percentuale_media": 58.7
       }
     ]
   }

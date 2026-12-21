@@ -2,7 +2,7 @@
   "Totale parcheggi in struttura": {
     "Monday": [
       {
-        "media": 898.6,
+        "media": 898.5,
         "min": 194,
         "max": 1445,
         "percentuale_media": 37.3
@@ -14,16 +14,16 @@
         "percentuale_media": 36.4
       },
       {
-        "media": 847.1,
+        "media": 845.6,
         "min": 162,
         "max": 1445,
-        "percentuale_media": 38.3
+        "percentuale_media": 38.1
       },
       {
-        "media": 812.7,
+        "media": 793.8,
         "min": 144,
         "max": 1437,
-        "percentuale_media": 34.8
+        "percentuale_media": 34.0
       },
       {
         "media": 837.0,
@@ -962,13 +962,13 @@
         "percentuale_media": 54.0
       },
       {
-        "media": 1414.0,
+        "media": 1429.2,
         "min": 424,
         "max": 2141,
-        "percentuale_media": 57.5
+        "percentuale_media": 58.0
       },
       {
-        "media": 1432.4,
+        "media": 1433.4,
         "min": 538,
         "max": 2197,
         "percentuale_media": 58.0
@@ -992,16 +992,16 @@
         "percentuale_media": 53.9
       },
       {
-        "media": 1235.4,
+        "media": 1248.5,
         "min": 482,
         "max": 1797,
-        "percentuale_media": 49.8
+        "percentuale_media": 50.3
       },
       {
-        "media": 1247.7,
+        "media": 1249.5,
         "min": 534,
         "max": 1967,
-        "percentuale_media": 50.9
+        "percentuale_media": 51.0
       },
       {
         "media": 1140.1,
@@ -1010,16 +1010,16 @@
         "percentuale_media": 46.2
       },
       {
-        "media": 1014.1,
+        "media": 1014.3,
         "min": 330,
         "max": 1748,
-        "percentuale_media": 41.5
+        "percentuale_media": 41.6
       },
       {
-        "media": 926.5,
+        "media": 932.1,
         "min": 242,
         "max": 1506,
-        "percentuale_media": 37.9
+        "percentuale_media": 38.1
       }
     ]
   }
