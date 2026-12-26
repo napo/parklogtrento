@@ -628,7 +628,7 @@
         "percentuale_media": 32.1
       },
       {
-        "media": 923.2,
+        "media": 923.7,
         "min": 132,
         "max": 1553,
         "percentuale_media": 37.2
@@ -670,16 +670,16 @@
         "percentuale_media": 69.1
       },
       {
-        "media": 1665.9,
-        "min": 984,
+        "media": 1636.2,
+        "min": 402,
         "max": 2311,
-        "percentuale_media": 67.5
+        "percentuale_media": 66.3
       },
       {
-        "media": 1704.9,
-        "min": 475,
+        "media": 1676.6,
+        "min": 351,
         "max": 2281,
-        "percentuale_media": 69.2
+        "percentuale_media": 68.1
       },
       {
         "media": 1654.7,
@@ -706,16 +706,16 @@
         "percentuale_media": 61.4
       },
       {
-        "media": 1514.5,
+        "media": 1507.1,
         "min": 558,
         "max": 1979,
-        "percentuale_media": 61.3
+        "percentuale_media": 60.9
       },
       {
-        "media": 1495.1,
+        "media": 1483.0,
         "min": 802,
         "max": 1978,
-        "percentuale_media": 60.1
+        "percentuale_media": 59.5
       },
       {
         "media": 1426.6,
@@ -732,16 +732,16 @@
     ],
     "Saturday": [
       {
-        "media": 1074.0,
+        "media": 1072.5,
         "min": 447,
         "max": 1546,
-        "percentuale_media": 44.2
+        "percentuale_media": 44.1
       },
       {
-        "media": 996.0,
-        "min": 330,
+        "media": 982.6,
+        "min": 230,
         "max": 1350,
-        "percentuale_media": 40.6
+        "percentuale_media": 40.1
       },
       {
         "media": 959.9,
@@ -768,16 +768,16 @@
         "percentuale_media": 34.2
       },
       {
-        "media": 869.9,
+        "media": 868.9,
         "min": 108,
         "max": 1267,
-        "percentuale_media": 35.7
+        "percentuale_media": 35.6
       },
       {
-        "media": 961.4,
+        "media": 957.8,
         "min": 122,
         "max": 1510,
-        "percentuale_media": 39.1
+        "percentuale_media": 38.9
       },
       {
         "media": 1108.5,
